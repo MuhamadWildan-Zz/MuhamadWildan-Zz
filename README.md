@@ -8,10 +8,10 @@ Saya menggunakan GitHub ini untuk mendokumentasikan proses belajar, mulai dari t
 
 ## Currently Exploring
 
-- Machine Learning
-- Mathematics
+- Linux
 - Physics
 - Computer Vision
+- Machine Learning
 
 ## Technologies
 
